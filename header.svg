@@ -12,26 +12,38 @@
     .cursor { fill: #f2f2f2; animation: blink 1.1s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
   </style>
+
+  <!-- janela -->
   <rect x="0.5" y="0.5" width="899" height="229" rx="10" fill="#0d0d0d" stroke="#222"/>
+
+  <!-- tabline -->
   <rect x="1" y="1" width="898" height="28" rx="10" fill="#141414"/>
   <rect x="1" y="18" width="898" height="11" fill="#141414"/>
   <rect x="14" y="7" width="96" height="16" rx="3" fill="#232323"/>
-  <text class="mono stT" x="24" y="19" style="fill:#cfcfcf">about.md</text>
+  <text class="mono stT" x="24" y="19" fill="#cfcfcf" style="fill:#cfcfcf">about.md</text>
   <text class="mono stT" x="124" y="19">stack.lua</text>
   <circle cx="872" cy="15" r="4" fill="#3a3a3a"/>
   <circle cx="856" cy="15" r="4" fill="#3a3a3a"/>
   <circle cx="840" cy="15" r="4" fill="#3a3a3a"/>
+
+  <!-- numeros de linha -->
   <g class="mono ln" text-anchor="end">
     <text x="40" y="62">1</text>
     <text x="40" y="100">2</text>
     <text x="40" y="128">3</text>
     <text x="40" y="156">4</text>
   </g>
-  <text class="mono tilde" x="30" y="182">~</text>
+  <g class="mono tilde">
+    <text x="30" y="182">~</text>
+  </g>
+
+  <!-- conteudo -->
   <text class="mono dim" x="62" y="62">-- hello, world</text>
   <text class="mono name" x="62" y="104">Luiz Pedro<tspan class="cursor">_</tspan></text>
   <text class="mono role" x="62" y="134">full stack &amp; systems developer</text>
   <text class="mono dim" x="62" y="158">web · legacy · security</text>
+
+  <!-- statusline -->
   <rect x="1" y="197" width="898" height="32" rx="10" fill="#141414"/>
   <rect x="1" y="197" width="898" height="12" fill="#141414"/>
   <rect class="bar" x="1" y="197" width="84" height="32" rx="10"/>
